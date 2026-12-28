@@ -1,42 +1,45 @@
-# Ahmed Faisal — Developer Portfolio 🚀
+# Ahmed Faisal – Developer Portfolio
 
-Welcome to my personal developer portfolio! This website showcases my projects, technical skills, services, and journey as a young developer interested in Python development, web applications, and AI automation.
+A personal developer portfolio showcasing my projects, technical skills, and services. Built with HTML, CSS, and JavaScript, the website presents my work and provides a simple way for potential clients and collaborators to contact me.
 
-🌐 **Live Portfolio:** [View My Portfolio](https://ahmedfaisalcareer.github.io/Ahmed-Faisal-Developer/)
+## 🌐 Live Portfolio
+
+[View My Portfolio](https://ahmedfaisalcareer.github.io/Ahmed-Faisal-Developer/)
 
 ## ✨ Features
 
-- **Modern Design:** Clean layout with a professional visual style.
-- **Responsive Layout:** Designed to work across desktop and mobile screens.
-- **About Me:** Learn about my development journey and interests.
-- **Skills Section:** Explore my technical skills and technologies.
-- **Project Showcase:** Browse my projects with interactive project cards and filters.
-- **Services Section:** Discover the development services I offer.
-- **Contact Form:** Send me a message directly through the website using Formspree.
-- **Social Links:** Connect with me on GitHub and LinkedIn.
-- **Animations:** Smooth scrolling, reveal effects, and interactive elements.
+- **Modern Design:** Clean, professional layout with a warm colour theme.
+- **Responsive Layout:** Designed to work across desktop, tablet, and mobile screens.
+- **About Section:** Introduction and background.
+- **Skills Section:** Technologies and tools I work with.
+- **Projects Showcase:** Displays selected development projects.
+- **Services Section:** Highlights the types of solutions I can build.
+- **Project Filtering:** Browse projects by category.
+- **Contact Section:** Direct email contact.
+- **Interactive Elements:** Smooth scrolling, reveal animations, and responsive navigation.
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Formspree — contact form handling
-- GitHub Pages — website hosting
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling, layout, and responsiveness |
+| JavaScript | Interactive functionality |
 
 ## 📂 Project Structure
 
 ```text
 Ahmed-Faisal-Developer/
+│
 ├── index.html
 └── README.md
 ```
 
-The main website, including its HTML, CSS, and JavaScript, is contained in `index.html`.
+The portfolio is built as a single-page website. Its HTML, CSS, and JavaScript are contained in `index.html`.
 
 ## 🚀 Run Locally
 
-1. Clone this repository:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/AhmedFaisalCareer/Ahmed-Faisal-Developer.git
@@ -50,33 +53,28 @@ The main website, including its HTML, CSS, and JavaScript, is contained in `inde
 
 3. Open `index.html` in your browser.
 
-No package installation or build process is required.
+You can also open the folder in Visual Studio Code and use the Live Server extension.
 
-## 🌍 Deployment
+## 📌 Featured Projects
 
-This portfolio is hosted with **GitHub Pages**.
+Some projects showcased in my portfolio include:
 
-To publish updates:
-1. Make your changes to `index.html`.
-2. Commit and push the changes to GitHub.
-3. Make sure GitHub Pages is enabled in the repository settings.
+- **RestaurantFlow** – A restaurant-focused application.
+- **Coffee With Us** – A coffee business application.
+- **StudyPro AI** – An AI-powered study helper.
+- **Marketly** – A multi-vendor e-commerce marketplace currently in development.
+- **NovaMart** – An e-commerce website.
 
-Your published website will update after GitHub Pages finishes deploying the changes.
+## 📬 Contact
 
-## 📬 Contact Me
+Interested in discussing a website, business application, or custom software idea?
 
-Have a project idea or want to discuss a collaboration? Feel free to connect with me.
-
-- **GitHub:** [AhmedFaisalCareer](https://github.com/AhmedFaisalCareer)
+- **Email:** ahmedfaisal.career@gmail.com
 - **LinkedIn:** [Ahmed Faisal](https://www.linkedin.com/in/ahmed-faisal-ai/)
-- **Portfolio:** [Visit My Website](https://ahmedfaisalcareer.github.io/Ahmed-Faisal-Developer/)
-
-You can also use the contact form on my portfolio website.
-
-## 🎯 My Goal
-
-My goal is to keep learning, build useful applications, solve real-world problems, and grow as a developer in Python, web development, and AI automation.
+- **GitHub:** [AhmedFaisalCareer](https://github.com/AhmedFaisalCareer)
 
 ---
 
-⭐ **Thanks for visiting my portfolio!** Feel free to explore my projects and connect with me.
+**Built by Ahmed Faisal**
+
+*Learning, building, and creating practical digital solutions.*
